@@ -98,11 +98,11 @@ wheels = [
 
 [[package]]
 name = "lefthook"
-version = "2.0.2"
+version = "2.0.14"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/38/c5/1a7c2bc4528d553f2e6fd66af6e79c9b25fb812d308494f1a54477a39132/lefthook-2.0.2.tar.gz", hash = "sha256:af6c2d057bac162aa3e5c0340f71a40bf10d0a54ff414536be2e2f83477865b2", size = 54460598, upload-time = "2025-10-29T07:44:24.358Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/e5/b2/ae90ff015705b5fa695c6bceb2a175f05f84431de5f4a3b715d7eb7062c9/lefthook-2.0.14.tar.gz", hash = "sha256:8780833c44c466b3c14a445e84cef55114a36bc871b9abf1852740ed0aa10e39", size = 50173372, upload-time = "2026-01-12T09:37:20.392Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/1d/8e/c3041e8d3ab48079686919a5e656b36180c2afab7ac4e3689386e178837c/lefthook-2.0.2-py3-none-any.whl", hash = "sha256:11744a9fa58e43f12e8d882e7ffa8074101ce504d57e68090297760b25d5b275", size = 54717709, upload-time = "2025-10-29T07:44:21.337Z" },
+    { url = "https://files.pythonhosted.org/packages/68/d3/5d8506d87b7a0a660a7878e7f21bf17671ee3740b4293178262d07037407/lefthook-2.0.14-py3-none-any.whl", hash = "sha256:0e7c27e9a93bd1f2cad0b0b16be904ab5ec1ad819bfa24b054875af0e5be91ce", size = 50414995, upload-time = "2026-01-12T09:37:17.613Z" },
 ]
 
 [[package]]
